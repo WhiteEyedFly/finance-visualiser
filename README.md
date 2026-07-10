@@ -12,13 +12,15 @@ Both talk to the database through `finance_data.py` (business logic) and
 
 ## 1. Useful commands
 
+```
 Set up requirements with:           pip install -r requirements.txt
 Enter venv with source:             .venv/bin/activate.fish
 Enter Mariadb with:                 mysql -u root -p
 Initialise the database with:       mysql -u root -p < schema.sql
 Reset password with:                ALTER USER 'finance_app'@'localhost' IDENTIFIED BY 'your_new_password';
-ALTER USER 'finance_app'@'127.0.0.1' IDENTIFIED BY 'your_new_password';
-FLUSH PRIVILEGES;
+                                    ALTER USER 'finance_app'@'127.0.0.1' IDENTIFIED BY 'your_new_password';
+                                    FLUSH PRIVILEGES;
+```
 
 ## 2. Set up the database
 
